@@ -119,7 +119,7 @@ class DataAnalysisAgent:
                     "Content-Type":  "application/json",
                 },
                 json={
-                    "model":       GROQ_MODEL,
+                    "model":       "openai/gpt-oss-120b",
                     "messages":    full_messages,
                     "max_tokens":  max_tokens,
                     "temperature": 0.3,     
