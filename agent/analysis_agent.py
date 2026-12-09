@@ -30,7 +30,7 @@ For conversational responses: Be concise, clear, and insightful.
 IMPORTANT: When generating SQL, always use the exact table name provided.
 """
 
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_MODEL = "openai/gpt-oss-120b"
 GROQ_API_BASE = "https://api.groq.com/openai/v1"
 
 
@@ -119,7 +119,7 @@ class DataAnalysisAgent:
                     "Content-Type":  "application/json",
                 },
                 json={
-                    "model":       "openai/gpt-oss-120b",
+                    "model":       GROQ_MODEL,
                     "messages":    full_messages,
                     "max_tokens":  max_tokens,
                     "temperature": 0.3,     
